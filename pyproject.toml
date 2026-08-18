@@ -1,0 +1,12 @@
+[build-system]
+requires=["hatchling"]
+build-backend="hatchling.build"
+[project]
+name="agent-worktree-guard"
+version="0.1.0"
+description="Git worktree guard for AI coding agents"
+readme="README.md"
+requires-python=">=3.9"
+license={text="MIT"}
+[project.scripts]
+worktree-guard="worktree_guard.cli:main"
